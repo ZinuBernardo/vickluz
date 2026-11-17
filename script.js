@@ -300,12 +300,4 @@ form.addEventListener("submit", (e) => {
   closeModal();
 });
 
-// ===== Botões gerais de WhatsApp =====
-document.querySelectorAll("[data-whatsapp-general]").forEach((el) => {
-  el.addEventListener("click", (e) => {
-    e.preventDefault();
-    openWhatsApp("Olá! Vim pelo site da Vickluz Comércio e gostaria de mais informações.");
-  });
-});
-
 document.getElementById("year").textContent = new Date().getFullYear();
